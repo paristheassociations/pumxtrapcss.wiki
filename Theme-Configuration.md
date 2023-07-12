@@ -9,4 +9,6 @@ from the solid color to the gradient color.
   --color-attribute-here: value
 }`
 
-# Font Import Link
+# Google Font Import Link
+
+We have a huge long @import Google Font link. You can change the font in the `:root` part
