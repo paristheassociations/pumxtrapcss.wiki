@@ -11,4 +11,8 @@ from the solid color to the gradient color.
 
 # Google Font Import Link
 
-We have a huge long @import Google Font link. You can change the font in the `:root` part
+We have a huge long `@import` Google Font link. You can change the font family in the `:root` part. 
+
+`:root {
+  --font-family: value
+}`
