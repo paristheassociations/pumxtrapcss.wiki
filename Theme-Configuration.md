@@ -2,7 +2,7 @@
 This is where you learn more about how to configure your website theme in Pumxtrap CSS
 
 # Color in the `:root` part
-We have added all the color properties in a section called `:root` in the pumxtrap.css file
+We have added all the color attribute in a section called `:root` in the pumxtrap.css file
 from the solid color to the gradient color.
 
 `:root {
